@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- Action для wizard -->
+    <record id="action_product_import_wizard" model="ir.actions.act_window">
+        <field name="name">Import Products</field>
+        <field name="res_model">product.import.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+    <!-- Menuitem -->
+    <menuitem id="menu_product_import"
+          name="Import Products"
+          parent="sale.product_menu_catalog"
+          action="action_product_import_wizard"
+          sequence="100"/>
+</odoo>

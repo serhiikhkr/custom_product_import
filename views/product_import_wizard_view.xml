@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="view_product_import_wizard" model="ir.ui.view">
+        <field name="name">product.import.wizard.form</field>
+        <field name="model">product.import.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Import Products from XLSX">
+                <group>
+                    <field name="file"
+                           filename="filename"
+                           widget="binary"
+                           options="{'accept': '.xlsx'}"/>
+                </group>
+
+                <separator string="How it works"/>
+
+                <group class="o_form_label">
+                    <div>• One row = one product variant</div>
+                    <div>• Products matched by Артикул</div>
+                    <div>• Re-import updates existing products</div>
+                </group>
+
+                <footer>
+                    <button name="action_import"
+                            type="object"
+                            string="Import"
+                            class="btn-primary"/>
+                    <button string="Cancel"
+                            class="btn-secondary"
+                            special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>
